@@ -1,8 +1,8 @@
 /* Mr BENZ — traductions FR / EN */
 window.MRB_I18N = {
   fr: {
-    'meta.title': 'Mr BENZ — Location, vente & réservation de voitures',
-    'meta.desc': 'Location et vente de voitures Mercedes, Porsche, BMW. Réservation rapide sur WhatsApp avec livraison.',
+    'meta.title': 'Mr BENZ — Location, vente & réservation de voitures à Yaoundé',
+    'meta.desc': 'Location et vente de voitures à Yaoundé, Cameroun (Mercedes, Porsche, véhicules récents). Réservation rapide sur WhatsApp (+237 6 87 35 53 83), livraison aéroport Nsimalen et ville.',
     'nav.fleet': 'Véhicules', 'nav.services': 'Fonctionnement', 'nav.faq': 'FAQ', 'nav.contact': 'Contact', 'nav.book': 'Réserver',
     'hero.eyebrow': 'Disponible aujourd\'hui · Réponse WhatsApp < 15 min',
     'hero.title': 'Louez ou achetez votre prochaine voiture.',
@@ -65,8 +65,8 @@ window.MRB_I18N = {
     'wa.general': 'Bonjour Mr BENZ, je souhaite avoir des informations.'
   },
   en: {
-    'meta.title': 'Mr BENZ — Car rental, sales & booking',
-    'meta.desc': 'Mercedes, Porsche and BMW car rental and sales. Quick WhatsApp booking with delivery.',
+    'meta.title': 'Mr BENZ — Car rental, sales & booking in Yaoundé',
+    'meta.desc': 'Car rental and sales in Yaoundé, Cameroon (Mercedes, Porsche, recent vehicles). Fast WhatsApp booking (+237 6 87 35 53 83), Nsimalen airport & city delivery.',
     'nav.fleet': 'Vehicles', 'nav.services': 'How it works', 'nav.faq': 'FAQ', 'nav.contact': 'Contact', 'nav.book': 'Book',
     'hero.eyebrow': 'Available today · WhatsApp reply < 15 min',
     'hero.title': 'Rent or buy your next car.',
