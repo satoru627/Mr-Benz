@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Mr BENZ — Location, vente &amp; réservation de voitures</title>
+  <meta name="description" data-i18n-content="meta.desc" content="Location et vente de voitures Mercedes, Porsche, BMW. Réservation rapide sur WhatsApp avec livraison.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/jpeg" href="nouveau_logo.jpg">
+  <link rel="apple-touch-icon" href="nouveau_logo.jpg">
+  <!-- Open Graph / WhatsApp / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CM">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Mr BENZ">
+  <meta property="og:title" content="Mr BENZ — Location, vente &amp; réservation de voitures à Yaoundé">
+  <meta property="og:description" content="Mercedes, Porsche et véhicules récents disponibles à Yaoundé, Cameroun. Réservation rapide sur WhatsApp (+237 6 87 35 53 83), livraison aéroport Nsimalen et ville.">
+  <meta property="og:image" content="assets/img/og-banner.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mr BENZ — Location, vente et réservation de voitures à Yaoundé, Cameroun">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mr BENZ — Location, vente &amp; réservation de voitures à Yaoundé">
+  <meta name="twitter:description" content="Mercedes, Porsche et véhicules récents disponibles à Yaoundé. Réservation directe sur WhatsApp.">
+  <meta name="twitter:image" content="assets/img/og-banner.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Mr BENZ">
+        <img src="nouveau_logo.jpg" alt="Logo Mr BENZ" class="logo-img" width="40" height="40">
+        <span>Mr BENZ</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#flotte" data-i18n="nav.fleet">Véhicules</a>
+        <a href="#fonctionnement" data-i18n="nav.services">Fonctionnement</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang" data-lang="fr" role="group" aria-label="Langue">
+          <span class="lang-pill" aria-hidden="true"></span>
+          <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#reservation" class="btn btn-primary btn-sm" data-i18n="nav.book">Réserver</a>
+
+        <button type="button" class="icon-btn menu-btn" id="menuOpen" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-top">
+      <a href="index.html" class="logo"><img src="nouveau_logo.jpg" alt="Logo Mr BENZ" class="logo-img" width="40" height="40"><span>Mr BENZ</span></a>
+      <button type="button" class="icon-btn" id="menuClose" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav>
+      <a href="#flotte" data-i18n="nav.fleet">Véhicules</a>
+      <a href="#fonctionnement" data-i18n="nav.services">Fonctionnement</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <a href="#reservation" class="btn btn-primary btn-block" data-i18n="nav.book">Réserver</a>
+  </div>
+
+  <main>
+    <!-- Hero + Booking integrated -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-stage">
+          <div class="hero-copy">
+            <span class="hero-pill hero-deco">
+              <span class="dot" aria-hidden="true"></span>
+              <span data-i18n="hero.eyebrow">Disponible aujourd'hui · Réponse WhatsApp &lt; 15 min</span>
+            </span>
+            <h1 class="h1 hero-lead" data-i18n="hero.title">Louez ou achetez votre prochaine voiture.</h1>
+            <p class="lead hero-support-1" data-i18n="hero.sub">Mercedes, Porsche et modèles récents livrés où vous voulez. Réservez en 30 secondes, sans paiement en ligne.</p>
+            <div class="hero-actions hero-support-2">
+              <a href="#reservation" class="btn btn-primary">
+                <span data-i18n="hero.cta1">Réserver maintenant</span>
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="#flotte" class="btn btn-ghost" data-i18n="hero.cta2">Voir les véhicules</a>
+            </div>
+            <div class="hero-proof hero-support-2">
+              <div class="stars" aria-label="5 sur 5">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <span><strong>4,9/5</strong> · <span data-i18n="rev.based">320+ avis Google</span></span>
+            </div>
+          </div>
+
+          <div class="hero-card hero-visual-in">
+            <div class="hero-card-media">
+              <img id="heroCarImg" src="assets/img/g63.jpg" alt="Mercedes-AMG G 63" fetchpriority="high" width="1280" height="800">
+              <div class="hero-card-top">
+                <span class="avail" data-i18n="card.available">Disponible</span>
+                <span class="hero-price-pill tabular" id="heroCarPrice">dès 350 000 FCFA/jour</span>
+              </div>
+            </div>
+            <div class="hero-card-bar">
+              <div class="hero-switcher" role="tablist" id="heroSwitcher" aria-label="Aperçu rapide">
+                <span class="hero-switcher-pill" aria-hidden="true"></span>
+                <button type="button" role="tab" aria-selected="true" data-hero-car="mercedes-g63">G 63</button>
+                <button type="button" role="tab" aria-selected="false" data-hero-car="porsche-911">911 Carrera</button>
+                <button type="button" role="tab" aria-selected="false" data-hero-car="mercedes-s-class">Classe S</button>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="heroQuickBook" data-i18n="card.book">Réserver</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking bar -->
+        <div class="booking" id="reservation">
+          <div class="booking-head">
+            <div class="seg" role="tablist" id="bookTabs">
+              <span class="seg-pill" aria-hidden="true"></span>
+              <button type="button" role="tab" aria-selected="true" data-mode="rent" data-i18n="book.tabRent">Location</button>
+              <button type="button" role="tab" aria-selected="false" data-mode="buy" data-i18n="book.tabBuy">Achat</button>
+            </div>
+            <p class="booking-note" data-i18n="book.note">Sans paiement en ligne · Réponse WhatsApp en moins de 15 min</p>
+          </div>
+
+          <!-- Form: Rent -->
+          <form class="booking-form rent" id="rentForm" novalidate>
+            <div class="field has-select">
+              <label for="rentCar" data-i18n="book.car">Véhicule</label>
+              <select id="rentCar" name="car"></select>
+              <span class="err" data-i18n="book.errCar">Choisissez un véhicule</span>
+            </div>
+
+            <div class="field has-select">
+              <label for="rentPickup" data-i18n="book.pickup">Lieu de départ</label>
+              <select id="rentPickup" name="pickup"></select>
+            </div>
+
+            <div class="field">
+              <label for="rentStart" data-i18n="book.start">Départ</label>
+              <div class="field-dt">
+                <input type="date" id="rentStart" name="start" required>
+                <select id="rentStartTime" name="startTime" aria-label="Heure de départ"></select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="rentEnd" data-i18n="book.end">Retour</label>
+              <div class="field-dt">
+                <input type="date" id="rentEnd" name="end" required>
+                <select id="rentEndTime" name="endTime" aria-label="Heure de retour"></select>
+              </div>
+              <span class="err" data-i18n="book.errDates">Le retour doit être après le départ</span>
+            </div>
+
+            <div class="field">
+              <label for="rentName" data-i18n="book.name">Votre nom</label>
+              <input type="text" id="rentName" name="name" data-i18n-ph="book.namePh" placeholder="Prénom Nom" autocomplete="name" required>
+              <span class="err" data-i18n="book.errName">Indiquez votre nom</span>
+            </div>
+
+            <div class="booking-submit">
+              <div class="booking-summary tabular" id="rentSummary"></div>
+              <button type="submit" class="btn btn-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.01c-.25.7-1.43 1.34-1.98 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+                <span data-i18n="book.submit">Réserver sur WhatsApp</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Extra options for rent -->
+          <div class="booking-extra" id="rentExtra">
+            <label class="toggle">
+              <input type="checkbox" id="diffReturn">
+              <span class="track" aria-hidden="true"></span>
+              <span data-i18n="book.diffReturn">Restituer à un autre endroit</span>
+            </label>
+          </div>
+          <div class="extra-fields" id="rentExtraFields" hidden>
+            <div class="field has-select">
+              <label for="rentReturn" data-i18n="book.return">Lieu de retour</label>
+              <select id="rentReturn" name="returnLoc"></select>
+            </div>
+            <div class="field">
+              <label for="rentPhone" data-i18n="book.phone">Téléphone</label>
+              <input type="tel" id="rentPhone" name="phone" placeholder="+237 6 87 35 53 83" autocomplete="tel">
+            </div>
+          </div>
+
+          <!-- Form: Buy -->
+          <form class="booking-form buy" id="buyForm" hidden novalidate>
+            <div class="field has-select">
+              <label for="buyCar" data-i18n="book.car">Véhicule</label>
+              <select id="buyCar" name="car"></select>
+              <span class="err" data-i18n="book.errCar">Choisissez un véhicule</span>
+            </div>
+
+            <div class="field has-select">
+              <label for="buyRequest" data-i18n="book.request">Votre demande</label>
+              <select id="buyRequest" name="request">
+                <option value="test" data-i18n="book.reqTest">Essai routier</option>
+                <option value="offer" data-i18n="book.reqOffer">Faire une offre</option>
+                <option value="info" data-i18n="book.reqInfo">Plus d'informations</option>
+                <option value="trade" data-i18n="book.reqTrade">Reprise de mon véhicule</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="buyName" data-i18n="book.name">Votre nom</label>
+              <input type="text" id="buyName" name="name" data-i18n-ph="book.namePh" placeholder="Prénom Nom" autocomplete="name" required>
+              <span class="err" data-i18n="book.errName">Indiquez votre nom</span>
+            </div>
+
+            <div class="field">
+              <label for="buyPhone" data-i18n="book.phone">Téléphone</label>
+              <input type="tel" id="buyPhone" name="phone" placeholder="+237 6 87 35 53 83" autocomplete="tel">
+            </div>
+
+            <div class="booking-submit">
+              <div class="booking-summary tabular" id="buySummary"></div>
+              <button type="submit" class="btn btn-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.01c-.25.7-1.43 1.34-1.98 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+                <span data-i18n="book.submitBuy">Envoyer sur WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Compact trust row -->
+        <div class="trust">
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <span><strong>4,9 / 5</strong> · <span data-i18n="trust.rating">Avis Google</span></span>
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span data-i18n="trust.delivery">Livraison aéroport &amp; hôtel</span>
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span data-i18n="trust.km">Jusqu'à 300 km/jour inclus</span>
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span data-i18n="trust.support">Assurance &amp; assistance 7j/7</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fleet (Location + Vente unified with clean tabs) -->
+    <section class="section" id="flotte">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="fleet.eyebrow">Catalogue</span>
+            <h2 class="h2" data-i18n="fleet.title">Nos véhicules disponibles</h2>
+          </div>
+          <span class="fleet-count tabular" id="fleetCount"></span>
+        </div>
+
+        <div class="filters">
+          <div class="seg" role="group" id="modeFilter" aria-label="Mode">
+            <span class="seg-pill" aria-hidden="true"></span>
+            <button type="button" aria-selected="true" data-filter-mode="all" data-i18n="fleet.all">Tout</button>
+            <button type="button" aria-selected="false" data-filter-mode="rent" data-i18n="fleet.rent">Location</button>
+            <button type="button" aria-selected="false" data-filter-mode="sale" data-i18n="fleet.sale">Vente</button>
+          </div>
+
+          <div class="chips" role="group" aria-label="Catégorie">
+            <button type="button" class="chip" aria-pressed="true" data-filter-cat="all" data-i18n="cat.all">Toutes</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter-cat="suv" data-i18n="cat.suv">SUV</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter-cat="sedan" data-i18n="cat.sedan">Berline</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter-cat="sport" data-i18n="cat.sport">Sportive</button>
+          </div>
+        </div>
+
+        <div class="car-grid" id="carGrid"></div>
+      </div>
+    </section>
+
+    <!-- How it works + Services (compact combined) -->
+    <section class="section section-soft" id="fonctionnement">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="how.eyebrow">Simple et rapide</span>
+            <h2 class="h2" data-i18n="how.title">Comment réserver</h2>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">1</span>
+            <h3 data-i18n="how.s1t">Choisissez votre véhicule</h3>
+            <p data-i18n="how.s1d">Sélectionnez la voiture, vos dates et le lieu de départ ou de livraison.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">2</span>
+            <h3 data-i18n="how.s2t">Confirmez sur WhatsApp</h3>
+            <p data-i18n="how.s2d">Votre demande arrive pré-remplie. Un conseiller valide la disponibilité en quelques minutes.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">3</span>
+            <h3 data-i18n="how.s3t">Prenez la route</h3>
+            <p data-i18n="how.s3d">Récupérez la voiture au showroom ou faites-la livrer lavée et le plein fait.</p>
+          </article>
+        </div>
+
+        <div class="services-strip">
+          <div class="svc-mini">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <div><strong data-i18n="svc.1t">Livraison partout</strong><span data-i18n="svc.1d">Aéroport, gare, hôtel ou domicile.</span></div>
+          </div>
+          <div class="svc-mini">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+            <div><strong data-i18n="svc.2t">Chauffeur en option</strong><span data-i18n="svc.2d">Pour transferts et événements.</span></div>
+          </div>
+          <div class="svc-mini">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            <div><strong data-i18n="svc.3t">Assurance incluse</strong><span data-i18n="svc.3d">Tous risques + assistance 24h/24.</span></div>
+          </div>
+          <div class="svc-mini">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+            <div><strong data-i18n="svc.4t">Garantie &amp; reprise</strong><span data-i18n="svc.4d">Véhicules à vendre garantis 12 mois.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ + Direct WhatsApp card side-by-side -->
+    <section class="section" id="faq">
+      <div class="container bottom-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:16px">
+            <div>
+              <span class="eyebrow" data-i18n="faq.eyebrow">FAQ</span>
+              <h2 class="h2" data-i18n="faq.title">Questions fréquentes</h2>
+            </div>
+          </div>
+
+          <div class="faq">
+            <details open>
+              <summary><span data-i18n="faq.q1">Quelles sont les conditions pour louer ?</span><span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer" data-i18n="faq.a1">Avoir au moins 25 ans, 3 ans de permis, une pièce d'identité valide et une carte bancaire pour la caution.</div>
+            </details>
+            <details>
+              <summary><span data-i18n="faq.q2">Comment fonctionne la caution ?</span><span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer" data-i18n="faq.a2">La caution est une empreinte bancaire non débitée, libérée sous 7 jours après le retour du véhicule.</div>
+            </details>
+            <details>
+              <summary><span data-i18n="faq.q3">Le kilométrage est-il limité ?</span><span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer" data-i18n="faq.a3">Chaque location inclut 200 à 300 km par jour selon le modèle. Des forfaits illimités sont disponibles.</div>
+            </details>
+            <details>
+              <summary><span data-i18n="faq.q4">Puis-je essayer une voiture avant d'acheter ?</span><span class="plus" aria-hidden="true"></span></summary>
+              <div class="answer" data-i18n="faq.a4">Oui, demandez simplement un essai sur WhatsApp : au showroom ou à votre adresse.</div>
+            </details>
+          </div>
+        </div>
+
+        <aside class="cta-card">
+          <h2 class="h2" data-i18n="cta.title">Besoin d'un conseil ou d'un devis ?</h2>
+          <p data-i18n="cta.sub">Écrivez-nous directement sur WhatsApp, un conseiller vous répond en quelques minutes.</p>
+          <a href="#" class="btn btn-wa btn-block" id="directWaBtn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.01c-.25.7-1.43 1.34-1.98 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+            <span data-i18n="cta.btn">Écrire sur WhatsApp</span>
+          </a>
+          <div class="cta-reviews">
+            <div class="stars" aria-label="5 sur 5">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span><strong>4,9/5</strong> · <span data-i18n="rev.based">320+ avis Google</span></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Compact Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="nouveau_logo.jpg" alt="Logo Mr BENZ" class="logo-img" width="40" height="40"><span>Mr BENZ</span></a>
+          <p data-i18n="foot.tag">Location, vente et réservation de voitures.</p>
+        </div>
+
+        <div>
+          <h4 data-i18n="foot.explore">Navigation</h4>
+          <ul>
+            <li><a href="#flotte" data-i18n="nav.fleet">Véhicules</a></li>
+            <li><a href="#fonctionnement" data-i18n="nav.services">Fonctionnement</a></li>
+            <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="foot.contact">Contact</h4>
+          <ul>
+            <li><a href="#" id="footerPhone"></a></li>
+            <li><a href="#" id="footerEmail"></a></li>
+            <li id="footerAddress"></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="foot.hours">Horaires</h4>
+          <ul>
+            <li id="footerHours"></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow">2026</span> Mr BENZ — <span data-i18n="foot.rights">Tous droits réservés.</span></span>
+        <span data-i18n="foot.legal">Mentions légales</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky bar -->
+  <div class="mobile-bar" id="mobileBar">
+    <a href="#reservation" class="btn btn-primary" data-i18n="mobile.book">Réserver maintenant</a>
+    <a href="#" class="btn btn-wa" id="mobileWaBtn" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.01c-.25.7-1.43 1.34-1.98 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+    </a>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.01c-.25.7-1.43 1.34-1.98 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

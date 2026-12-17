@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr BENZ — Véhicule</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/jpeg" href="nouveau_logo.jpg">
+  <link rel="apple-touch-icon" href="nouveau_logo.jpg">
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mr BENZ">
+  <meta property="og:title" content="Mr BENZ — Véhicules à louer et à vendre à Yaoundé">
+  <meta property="og:description" content="Consultez nos véhicules disponibles à Yaoundé, Cameroun et réservez directement sur WhatsApp.">
+  <meta property="og:image" content="assets/img/og-banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/img/og-banner.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="detail">
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Mr BENZ">
+        <img src="nouveau_logo.jpg" alt="Logo Mr BENZ" class="logo-img" width="40" height="40">
+        <span>Mr BENZ</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html#flotte" data-i18n="nav.fleet">Véhicules</a>
+        <a href="index.html#fonctionnement" data-i18n="nav.services">Fonctionnement</a>
+        <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang" data-lang="fr" role="group" aria-label="Langue">
+          <span class="lang-pill" aria-hidden="true"></span>
+          <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#asideBooking" class="btn btn-primary btn-sm" data-i18n="nav.book">Réserver</a>
+
+        <button type="button" class="icon-btn menu-btn" id="menuOpen" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-top">
+      <a href="index.html" class="logo"><img src="nouveau_logo.jpg" alt="Logo Mr BENZ" class="logo-img" width="40" height="40"><span>Mr BENZ</span></a>
+      <button type="button" class="icon-btn" id="menuClose" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav>
+      <a href="index.html#flotte" data-i18n="nav.fleet">Véhicules</a>
+      <a href="index.html#fonctionnement" data-i18n="nav.services">Fonctionnement</a>
+      <a href="index.html#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <a href="#asideBooking" class="btn btn-primary btn-block" data-i18n="nav.book">Réserver</a>
+  </div>
+
+  <main id="detailRoot"></main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="nouveau_logo.jpg" alt="Logo Mr BENZ" class="logo-img" width="40" height="40"><span>Mr BENZ</span></a>
+          <p data-i18n="foot.tag">Location, vente et réservation de voitures.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot.explore">Navigation</h4>
+          <ul>
+            <li><a href="index.html#flotte" data-i18n="nav.fleet">Véhicules</a></li>
+            <li><a href="index.html#fonctionnement" data-i18n="nav.services">Fonctionnement</a></li>
+            <li><a href="index.html#faq" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="foot.contact">Contact</h4>
+          <ul>
+            <li><a href="#" id="footerPhone"></a></li>
+            <li><a href="#" id="footerEmail"></a></li>
+            <li id="footerAddress"></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="foot.hours">Horaires</h4>
+          <ul><li id="footerHours"></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="yearNow">2026</span> Mr BENZ — <span data-i18n="foot.rights">Tous droits réservés.</span></span>
+        <span data-i18n="foot.legal">Mentions légales</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.01c-.25.7-1.43 1.34-1.98 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
